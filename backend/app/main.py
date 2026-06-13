@@ -35,7 +35,7 @@ app = FastAPI(title="Suppliers Management API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=["http://localhost:3000", "https://supply-chain-c1on7hqzb-distribution-umesh.vercel.app", "https://supply-chain-git-master-distribution-umesh.vercel.app", "https://supply-chain-green.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
