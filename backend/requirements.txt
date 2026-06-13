@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+passlib[bcrypt]
+bcrypt==3.2.0
+python-jose[cryptography]
+SQLAlchemy
+openpyxl
+pydantic
+python-dotenv
+debugpy
